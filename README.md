@@ -7,8 +7,13 @@
 
 Running **stateful data workloads on Kubernetes**: operators, PVCs, topology spread, backups, pod disruption budgets.
 
+## 2027 update
+
+Stateful AI workloads are now first-class tenants on Kubernetes: GPU inference, vector databases, model artifacts, and training checkpoints all build on the storage, operator, and disruption budget patterns in this repo. See [docs/2027-update.md](docs/2027-update.md) for GPU node pool scheduling, model artifact versioning, checkpointing, and backup and DR for AI data.
+
 ## Contents
 
+- `docs/2027-update.md`
 - `docs/OPERATORS.md`
 - `docs/STORAGE.md`
 - `docs/PDB_HA.md`
